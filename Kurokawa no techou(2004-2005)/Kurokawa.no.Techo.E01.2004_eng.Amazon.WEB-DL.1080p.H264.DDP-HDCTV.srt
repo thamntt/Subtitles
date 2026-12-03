@@ -1,0 +1,2908 @@
+﻿1
+00:00:06,328 --> 00:00:08,863
+TORIN BANK
+
+2
+00:00:12,601 --> 00:00:15,903
+- Good morning.
+- Good morning.
+
+3
+00:00:18,840 --> 00:00:21,675
+- Welcome.
+- Welcome.
+
+4
+00:00:26,147 --> 00:00:27,481
+Please take your cash.
+
+5
+00:00:27,482 --> 00:00:28,749
+Please wait.
+
+6
+00:00:39,227 --> 00:00:41,195
+MOTOKO HARAGUCHI
+
+7
+00:00:42,163 --> 00:00:43,530
+Welcome.
+
+8
+00:00:44,532 --> 00:00:46,066
+Thank you.
+
+9
+00:00:46,801 --> 00:00:47,735
+That can't be!
+
+10
+00:00:48,270 --> 00:00:49,169
+There's no doubt about it.
+
+11
+00:00:52,007 --> 00:00:53,107
+DEPOSITS
+
+12
+00:00:53,108 --> 00:00:54,241
+SEIJIRO TANI
+
+13
+00:00:54,609 --> 00:00:56,911
+{\an5}MOTOKO HARAGUCHI: $50,000
+
+14
+00:00:56,411 --> 00:00:59,914
+Sir, shall we have Haraguchi
+come in?
+
+15
+00:01:00,248 --> 00:01:02,116
+Do it without anyone noticing.
+
+16
+00:01:02,617 --> 00:01:04,985
+Should we place security
+by the exit?
+
+17
+00:01:05,020 --> 00:01:08,555
+No. You and I are going to
+take care of this.
+
+18
+00:01:08,556 --> 00:01:09,957
+Otherwise...
+
+19
+00:01:11,493 --> 00:01:12,693
+...it'll be a catastrophe.
+
+20
+00:01:14,696 --> 00:01:16,163
+Thank you very much.
+
+21
+00:01:16,164 --> 00:01:18,465
+Ms. Haraguchi, please take
+your break.
+
+22
+00:01:19,164 --> 00:01:20,465
+Thanks.
+
+23
+00:03:13,181 --> 00:03:17,618
+Sir, have the other party's
+online access cut.
+
+24
+00:03:18,553 --> 00:03:20,087
+She got away!
+
+25
+00:03:27,028 --> 00:03:28,595
+Welcome.
+
+26
+00:03:28,596 --> 00:03:31,398
+Make your selection
+from the screen.
+
+27
+00:03:38,540 --> 00:03:40,741
+Freeze that account right away!
+
+28
+00:03:41,509 --> 00:03:44,511
+What? It's already canceled?
+
+29
+00:03:45,647 --> 00:03:47,915
+Thank you for your patronage.
+
+30
+00:04:14,542 --> 00:04:16,543
+Please wait...
+
+31
+00:04:47,542 --> 00:04:49,910
+To Shinbashi, please.
+
+32
+00:05:41,296 --> 00:05:43,397
+RESTAURANT IBUKI
+
+33
+00:05:49,370 --> 00:05:52,272
+HARAGUCHI
+
+34
+00:06:01,716 --> 00:06:03,050
+Thank you very much.
+
+35
+00:06:13,828 --> 00:06:15,729
+Nice dress. It looks goo
+on you.
+
+36
+00:06:16,030 --> 00:06:17,931
+It's a loaner.
+
+37
+00:06:18,032 --> 00:06:20,234
+You're so frank.
+
+38
+00:06:20,235 --> 00:06:21,935
+We're in the business
+to sells dreams.
+
+39
+00:06:22,770 --> 00:06:25,272
+To sell dreams means to lie.
+
+40
+00:06:25,740 --> 00:06:26,974
+That's right.
+
+41
+00:06:27,508 --> 00:06:29,209
+- Proprietress?
+- Yes?
+
+42
+00:06:29,544 --> 00:06:31,378
+I quit my day job today.
+
+43
+00:06:31,379 --> 00:06:34,414
+I'm going to survive off of
+my work in Ginza from now.
+
+44
+00:06:34,749 --> 00:06:36,416
+Well, congratulations.
+
+45
+00:06:38,655 --> 00:06:39,795
+I...
+
+46
+00:06:40,655 --> 00:06:48,195
+...feel like I was living a bigger lie
+before stepping into this world.
+
+47
+00:06:49,364 --> 00:06:52,933
+Sir, we're finished if our branch
+does an unannounced audit.
+
+48
+00:06:53,268 --> 00:06:54,835
+That's why we need to destroy
+all the evidence.
+
+49
+00:06:54,836 --> 00:06:57,271
+Even if that's possible,
+if there's an internal leak...
+
+50
+00:07:06,014 --> 00:07:07,681
+Yes?
+
+51
+00:07:07,682 --> 00:07:08,815
+Oh, it's you!
+
+52
+00:07:08,816 --> 00:07:11,018
+What have you done, Haraguchi?!
+
+53
+00:07:11,019 --> 00:07:13,220
+Do you understand what you've...
+
+54
+00:07:13,221 --> 00:07:15,088
+Return the $1.2 million.
+
+55
+00:07:15,089 --> 00:07:17,758
+"Torin Bank Ooi Branch,
+
+56
+00:07:17,759 --> 00:07:21,094
+account belonging to fictitious
+holder Seijiro Tani
+
+57
+00:07:21,095 --> 00:07:23,530
+with a balance of $725,200."
+
+58
+00:07:24,299 --> 00:07:30,337
+"Meguro Branch account belonging
+to Yosuke Akashi: $680,000."
+
+59
+00:07:30,338 --> 00:07:35,442
+"Kitaguchi Branch account belonging
+to Eiichi Kanbara: $730,000."
+
+60
+00:07:36,577 --> 00:07:41,581
+""Aoto Branch account belonging to
+Shigezo Shimoda: $660,000."
+
+61
+00:07:41,582 --> 00:07:45,719
+"Real name Kenji Narabayashi..."
+
+62
+00:07:47,455 --> 00:07:50,724
+Shall I continue reading out
+these fake accounts?
+
+63
+00:07:51,726 --> 00:07:52,926
+You...
+
+64
+00:07:52,927 --> 00:07:54,394
+That's...
+
+65
+00:07:54,796 --> 00:07:59,900
+I'm not planning to give back
+the $1.2 million.
+
+66
+00:08:02,770 --> 00:08:07,140
+You're helping the wealthy
+with hidden accounts.
+
+67
+00:08:07,141 --> 00:08:09,276
+If you want that to become public,
+
+68
+00:08:09,277 --> 00:08:11,845
+go ahead and report me
+to the police.
+
+69
+00:08:11,846 --> 00:08:14,581
+- I'll call you again.
+- Wait!
+
+70
+00:08:17,318 --> 00:08:18,685
+It's for a man, isn't it?
+
+71
+00:08:19,220 --> 00:08:20,487
+What?
+
+72
+00:08:20,488 --> 00:08:22,756
+There's someone behind this.
+
+73
+00:08:22,757 --> 00:08:24,524
+You're being tricked!
+
+74
+00:08:27,962 --> 00:08:30,364
+I'm doing this by myself.
+
+75
+00:08:33,101 --> 00:08:38,972
+I embezzled $1.2 million
+all by myself.
+
+76
+00:08:40,341 --> 00:08:46,646
+You probably didn't think
+I had the guts to do this.
+
+77
+00:08:46,647 --> 00:08:47,681
+Am I wrong?
+
+78
+00:08:49,016 --> 00:08:51,651
+I thought too highly of you.
+
+79
+00:08:52,186 --> 00:08:55,155
+I mistook you for an honest
+and trustworthy person.
+
+80
+00:08:58,092 --> 00:09:06,066
+Those words don't mean
+anything to me.
+
+81
+00:09:51,412 --> 00:09:53,547
+Motoko!
+
+82
+00:09:56,284 --> 00:09:58,852
+What are you doing? Here...
+
+83
+00:10:04,392 --> 00:10:06,426
+Hurry up and get in!
+
+84
+00:10:22,276 --> 00:10:24,578
+ONE YEAR AGO
+
+85
+00:10:25,313 --> 00:10:30,217
+Every day, large sums of cash
+would flow over my hand.
+
+86
+00:10:31,552 --> 00:10:36,122
+Large sums would move
+with the click of a button.
+
+87
+00:10:37,458 --> 00:10:39,493
+My senses began to numb.
+
+88
+00:10:41,929 --> 00:10:43,230
+Welcome.
+
+89
+00:10:48,703 --> 00:10:51,805
+This lady smells like
+disinfectant.
+
+90
+00:10:52,740 --> 00:10:56,943
+She would come to make her
+deposit about once a month.
+
+91
+00:10:59,280 --> 00:11:04,551
+This person, Kanbara,
+doesn't exist in reality.
+
+92
+00:11:06,487 --> 00:11:07,888
+HARAGUCHI
+
+93
+00:11:09,023 --> 00:11:11,324
+Small numbers of people
+
+94
+00:11:11,325 --> 00:11:15,662
+are allowed to have many
+fake accounts to dodge taxes.
+
+95
+00:11:16,998 --> 00:11:20,133
+It's the bank's dirty little secret.
+
+96
+00:11:22,069 --> 00:11:24,504
+I'm a witness to that secret.
+
+97
+00:11:25,439 --> 00:11:27,774
+This file that contains
+the illicit information
+
+98
+00:11:27,775 --> 00:11:31,344
+is blocked and can't be copied.
+
+99
+00:11:31,679 --> 00:11:33,847
+That's the reason I copied
+the information
+
+100
+00:11:33,848 --> 00:11:36,483
+in this black leather notebook.
+
+101
+00:11:37,218 --> 00:11:42,689
+All of these accounts belong
+to people that don't exist.
+
+102
+00:11:44,625 --> 00:11:47,827
+I'll go ahead and make
+the deposit,
+
+103
+00:11:47,828 --> 00:11:49,963
+so please have a seat there.
+
+104
+00:11:50,298 --> 00:11:53,333
+You're wealthy, so pay your taxes.
+
+105
+00:11:54,468 --> 00:11:58,238
+I'm going to take it
+if you're not going to pay.
+
+106
+00:12:03,844 --> 00:12:05,211
+Excuse me...
+
+107
+00:12:05,212 --> 00:12:09,516
+I'm going to deposit $70,000
+after all, and they're smaller bills.
+
+108
+00:12:10,251 --> 00:12:15,155
+Then, please take a number
+and wait again.
+
+109
+00:12:16,791 --> 00:12:20,594
+- I'm sorry, but please take...
+- What are you doing?
+
+110
+00:12:20,595 --> 00:12:22,662
+My apologies, Ms. Kanbara.
+
+111
+00:12:25,433 --> 00:12:26,933
+My apologies.
+
+112
+00:12:28,803 --> 00:12:33,239
+I worked 10 years, and I've only
+been able to save $40,000.
+
+113
+00:12:34,775 --> 00:12:38,345
+Customers like me are only
+considered trash at banks.
+
+114
+00:12:41,515 --> 00:12:45,752
+Hello, this is Haraguchi from
+Torin Bank's Kitaguchi Branch.
+
+115
+00:12:45,753 --> 00:12:48,221
+Is Mrs. Tateshima home?
+
+116
+00:13:00,801 --> 00:13:05,805
+Hello, this is Haraguchi from
+Torin Bank's Kitaguchi Branch.
+
+117
+00:13:05,806 --> 00:13:07,907
+Is Mrs. Ishikawa home?
+
+118
+00:13:14,548 --> 00:13:18,351
+Is it true that Ms. Haraguchi
+is quarter Swedish?
+
+119
+00:13:18,986 --> 00:13:20,720
+Of course it's not true.
+
+120
+00:13:20,721 --> 00:13:22,956
+She says outrageous things
+like that all the time.
+
+121
+00:13:23,457 --> 00:13:27,794
+What about her mom remarrying
+a Chinese billionaire?
+
+122
+00:13:29,096 --> 00:13:31,765
+She comes from wealth
+but packs her lunch every day?
+
+123
+00:13:32,500 --> 00:13:37,003
+- She never talks about her home.
+- Yeah...
+
+124
+00:13:37,538 --> 00:13:40,407
+Remember she brought back
+chocolates from Hawaii?
+
+125
+00:13:40,408 --> 00:13:44,277
+She probably bought them
+at the department store!
+
+126
+00:13:46,414 --> 00:13:48,615
+- Excuse me!
+- Excuse me!
+
+127
+00:14:01,495 --> 00:14:04,330
+- Ugly old hag!
+- You old hag!
+
+128
+00:14:44,305 --> 00:14:46,573
+Should I take revenge?
+
+129
+00:14:47,508 --> 00:14:49,209
+Against money?
+
+130
+00:14:58,691 --> 00:15:04,424
+BLACK LEATHER NOTEBOOK
+
+131
+00:15:07,595 --> 00:15:10,463
+A WEEK LATER
+
+132
+00:15:17,813 --> 00:15:19,047
+Sir...!
+
+133
+00:15:25,813 --> 00:15:27,447
+I'm sorry to make you wait.
+
+134
+00:15:27,581 --> 00:15:29,115
+Welcome.
+
+135
+00:15:29,116 --> 00:15:30,617
+- May I have coffee, please?
+- Certainly.
+
+136
+00:15:32,520 --> 00:15:35,488
+I'd like to hear your response.
+
+137
+00:15:35,656 --> 00:15:39,626
+You don't feel any guilt for
+what you've done, Haraguchi?
+
+138
+00:15:39,927 --> 00:15:42,462
+Surprisingly, I don't.
+
+139
+00:15:43,164 --> 00:15:43,963
+You've become numb.
+
+140
+00:15:44,598 --> 00:15:45,731
+There's something wrong with her.
+
+141
+00:15:46,033 --> 00:15:49,636
+You don't feel any guilt
+yourself, sir?
+
+142
+00:15:49,950 --> 00:15:50,783
+Me?
+
+143
+00:15:50,920 --> 00:15:55,755
+You're aiding tax dodging if you
+admit there are fake accounts.
+
+144
+00:15:56,190 --> 00:15:58,157
+It's for the sake of our bank.
+
+145
+00:16:00,294 --> 00:16:01,694
+That's laughable.
+
+146
+00:16:01,695 --> 00:16:05,531
+The success of the branch leads
+to a successful career.
+
+147
+00:16:05,532 --> 00:16:08,167
+Men can climb up the ladder
+and keep getting promotions.
+
+148
+00:16:10,104 --> 00:16:11,704
+I'm leaving if you're going to
+lecture me.
+
+149
+00:16:11,805 --> 00:16:13,339
+Hey, wait!
+
+150
+00:16:13,340 --> 00:16:15,375
+I'll get to discussing the matter
+so sit down!
+
+151
+00:16:18,479 --> 00:16:21,481
+I have to go to work,
+so please hurry up.
+
+152
+00:16:21,982 --> 00:16:24,384
+- Work?
+- I work as a hostess in Ginza.
+
+153
+00:16:26,120 --> 00:16:29,889
+It's the type of business that
+banks despise.
+
+154
+00:16:32,426 --> 00:16:34,661
+You brought what you promised,
+right?
+
+155
+00:16:35,195 --> 00:16:36,596
+Of course.
+
+156
+00:16:49,476 --> 00:16:51,978
+Please sell me half of it
+for $600,000.
+
+157
+00:16:54,348 --> 00:16:54,981
+Huh?
+
+158
+00:16:54,982 --> 00:16:58,151
+$1.2 million couldn't be moved
+without the main branch noticing.
+
+159
+00:16:58,485 --> 00:17:01,754
+There's increased scrutiny with
+the increase of public funds,
+
+160
+00:17:01,755 --> 00:17:04,023
+and our bonus was decreased
+as well.
+
+161
+00:17:04,024 --> 00:17:05,792
+We're fighting for our survival.
+
+162
+00:17:05,893 --> 00:17:11,597
+But millions in bad debt were
+written off during the bubble period.
+
+163
+00:17:12,733 --> 00:17:14,701
+You take from people with
+no money,
+
+164
+00:17:14,702 --> 00:17:16,669
+but you're lenient on
+wealthy customers.
+
+165
+00:17:16,670 --> 00:17:18,237
+That's none of your business.
+
+166
+00:17:18,238 --> 00:17:19,872
+I agree with you.
+
+167
+00:17:19,873 --> 00:17:22,608
+There's no need for us
+to justify our actions.
+
+168
+00:17:22,609 --> 00:17:25,611
+I'm not doing this out of
+a sense of justice.
+
+169
+00:17:25,612 --> 00:17:27,647
+I'm doing this solely for myself.
+
+170
+00:17:28,182 --> 00:17:30,516
+Weren't you doing this knowing
+that it's wrong?
+
+171
+00:17:31,285 --> 00:17:33,953
+That's why you're not
+reporting me to the police.
+
+172
+00:17:35,489 --> 00:17:38,124
+I've worked alongside you
+for many years,
+
+173
+00:17:38,125 --> 00:17:40,293
+but I never suspected
+that you'd be so brazen.
+
+174
+00:17:40,461 --> 00:17:42,161
+Oh, is that right?
+
+175
+00:17:42,496 --> 00:17:47,800
+I'm touched that you're looking in my
+eyes and speaking to me for the first time.
+
+176
+00:17:55,617 --> 00:17:57,951
+CLUB SHOKUDAI
+
+177
+00:18:09,757 --> 00:18:12,025
+HAPPY BIRTHDAY, PROPRIETRESS
+FROM: KENJI NARABAYASHI
+
+178
+00:18:12,760 --> 00:18:15,461
+- Happy birthday!
+- Thank you.
+
+179
+00:18:18,999 --> 00:18:19,999
+Thank you.
+
+180
+00:18:20,334 --> 00:18:21,200
+Thank you.
+
+181
+00:18:22,269 --> 00:18:25,538
+- Proprietress.
+- Welcome.
+
+182
+00:18:25,539 --> 00:18:28,875
+Thank you for the lovely
+flowers, Doctor.
+
+183
+00:18:30,010 --> 00:18:34,580
+I'm embarrassed that it's placed
+where everyone can see it.
+
+184
+00:18:34,948 --> 00:18:37,250
+- Here, happy birthday.
+- Thank you very much.
+
+185
+00:18:37,251 --> 00:18:39,952
+Don't be embarrassed, everyone
+knows you around here.
+
+186
+00:18:41,088 --> 00:18:43,956
+- I saw you on TV last night.
+- My, my...
+
+187
+00:18:44,058 --> 00:18:48,327
+It's not the job of cosmetic
+surgeons to be in the public eye.
+
+188
+00:18:49,196 --> 00:18:51,197
+But I can't turn down
+these offers.
+
+189
+00:18:51,331 --> 00:18:53,866
+Welcome.
+Pardon me.
+
+190
+00:18:54,201 --> 00:18:57,904
+- Is she new?
+- She's been here for 6 months.
+
+191
+00:18:58,038 --> 00:18:59,639
+I introduced you to her before.
+
+192
+00:18:59,973 --> 00:19:01,207
+That's right.
+
+193
+00:19:03,143 --> 00:19:05,778
+She came off unfriendly
+at first.
+
+194
+00:19:05,779 --> 00:19:09,415
+She's gotten friendlier now
+so I couldn't tell.
+
+195
+00:19:09,550 --> 00:19:12,118
+Right? She looks particularly
+great today.
+
+196
+00:19:12,252 --> 00:19:13,719
+Did something good happen?
+
+197
+00:19:14,488 --> 00:19:17,123
+No, it's just because I'm wearing
+a kimono today.
+
+198
+00:19:18,092 --> 00:19:20,259
+Wonderful.
+
+199
+00:19:20,260 --> 00:19:24,230
+I'm in the business of making
+women pretty.
+
+200
+00:19:24,231 --> 00:19:29,435
+It's absolutely ideal to
+naturally look pretty like her.
+
+201
+00:19:29,770 --> 00:19:31,471
+Wow, thank you.
+
+202
+00:19:31,472 --> 00:19:33,973
+It's the first time anyone's
+said that about me.
+
+203
+00:19:34,708 --> 00:19:36,609
+- Here you go.
+- Thanks.
+
+204
+00:19:38,879 --> 00:19:41,080
+This is Kenji Narabayashi.
+
+205
+00:19:41,448 --> 00:19:45,718
+He has multiple fake accounts
+at Torin Bank.
+
+206
+00:19:45,719 --> 00:19:49,889
+Seijiro Tani, Yosuke Akashi,
+
+207
+00:19:49,890 --> 00:19:53,226
+Eiichi Kanbara, Shigezo Shimoda...
+
+208
+00:19:53,227 --> 00:19:56,262
+Those are aliases used by
+Kenji Narabayashi.
+
+209
+00:19:56,263 --> 00:20:01,968
+He operates the Narabayashi
+Cosmetic Clinic.
+
+210
+00:20:09,306 --> 00:20:13,342
+NARABAYASHI COSMETIC CLINIC
+
+211
+00:20:17,281 --> 00:20:17,914
+Scissors.
+
+212
+00:20:18,448 --> 00:20:19,448
+Yes, sir.
+
+213
+00:20:22,386 --> 00:20:23,252
+Here.
+
+214
+00:20:26,023 --> 00:20:27,056
+Ouch...
+
+215
+00:20:32,996 --> 00:20:35,064
+I'm going to insert
+the prosthesis.
+
+216
+00:20:38,702 --> 00:20:39,902
+Doctor...
+
+217
+00:20:42,903 --> 00:20:44,040
+Doctor?
+
+218
+00:22:12,596 --> 00:22:15,097
+TORIN BANK
+
+219
+00:22:43,960 --> 00:22:47,530
+{\an8}BRANCH MANAGER'S OFFICE
+
+220
+00:22:45,829 --> 00:22:47,530
+I'm astounded...
+
+221
+00:22:47,898 --> 00:22:49,365
+How daring.
+
+222
+00:22:50,100 --> 00:22:54,470
+I hadn't heard back from you,
+so I decided to come by.
+
+223
+00:22:54,738 --> 00:22:56,700
+I got it... I'll agree to it.
+
+224
+00:22:56,707 --> 00:22:58,340
+We won't ask for any
+of the money back.
+
+225
+00:22:58,341 --> 00:23:01,177
+But promise me you won't
+tell anyone.
+
+226
+00:23:01,378 --> 00:23:02,478
+Of course.
+
+227
+00:23:02,479 --> 00:23:06,582
+- Could you sign an agreement?
+- An agreement?
+
+228
+00:23:07,551 --> 00:23:11,587
+Sign an agreement stating you
+won't ask for a penny back.
+
+229
+00:23:12,456 --> 00:23:14,123
+He already promised you!
+
+230
+00:23:14,124 --> 00:23:15,758
+There's no need to do this.
+
+231
+00:23:16,593 --> 00:23:20,563
+I'm just one woman fighting
+against a big bank.
+
+232
+00:23:24,501 --> 00:23:26,035
+Here you go.
+
+233
+00:23:26,369 --> 00:23:29,105
+I HEREBY SIGN THAT I WILL NOT
+ASK FOR THE $1.2 MILLION BACK.
+
+234
+00:23:35,112 --> 00:23:37,913
+Don't you want the notebook?
+
+235
+00:23:51,094 --> 00:23:52,428
+And date it, too.
+
+236
+00:23:54,564 --> 00:23:56,665
+I need you to sign as well,
+Mr. Murai.
+
+237
+00:24:21,992 --> 00:24:24,126
+I need you to sign an agreement
+as well.
+
+238
+00:24:24,461 --> 00:24:28,164
+It's okay if it says I won't
+discuss the fake accounts?
+
+239
+00:24:30,000 --> 00:24:31,467
+You didn't make copies
+of this notebook, right?
+
+240
+00:24:31,935 --> 00:24:33,803
+You just have to trust me.
+
+241
+00:24:34,004 --> 00:24:37,306
+Unlike photos, I don't have
+any negatives to hand back.
+
+242
+00:24:39,643 --> 00:24:43,179
+We won't ever see each other
+again, correct?
+
+243
+00:24:45,048 --> 00:24:48,217
+Thank you for the last 10 years.
+
+244
+00:24:49,619 --> 00:24:50,586
+Hey...
+
+245
+00:24:51,154 --> 00:24:51,921
+Is there something else?
+
+246
+00:24:53,557 --> 00:24:57,560
+How is a lone woman going to
+spend $1.2 million?
+
+247
+00:24:57,561 --> 00:24:58,894
+What do you need the money for?
+
+248
+00:24:59,830 --> 00:25:01,664
+Are you planning to spend
+it all idly?
+
+249
+00:25:02,232 --> 00:25:06,635
+I want to go to high places.
+
+250
+00:25:07,771 --> 00:25:08,938
+What do you mean by that?
+
+251
+00:25:09,306 --> 00:25:11,407
+Who knows...
+
+252
+00:25:12,542 --> 00:25:18,080
+But somewhere high where I can
+look down on you... like this.
+
+253
+00:25:36,766 --> 00:25:38,133
+Welcome.
+
+254
+00:25:38,168 --> 00:25:39,902
+- Please get it.
+- Coming.
+
+255
+00:25:40,770 --> 00:25:44,840
+The proprietress from Mori called
+and wants a fortune telling.
+
+256
+00:25:45,208 --> 00:25:45,808
+I see...
+
+257
+00:25:46,710 --> 00:25:48,110
+Fortune telling?
+
+258
+00:25:48,445 --> 00:25:50,112
+It always comes true.
+
+259
+00:25:50,113 --> 00:25:53,082
+- It's kind of scary...
+- I just do it for fun.
+
+260
+00:25:53,416 --> 00:25:55,684
+I don't believe in fortune
+telling.
+
+261
+00:25:56,253 --> 00:25:57,820
+That's probably best.
+
+262
+00:26:00,390 --> 00:26:02,391
+I wonder what'll happen to me
+in the future.
+
+263
+00:26:04,728 --> 00:26:06,795
+Will I become successful?
+
+264
+00:26:32,355 --> 00:26:34,657
+Your fortune is gaining
+momentum...
+
+265
+00:26:35,825 --> 00:26:37,092
+...just like a storm.
+
+266
+00:26:38,662 --> 00:26:41,530
+Momentum like a storm, huh?
+
+267
+00:26:42,666 --> 00:26:44,767
+That doesn't sound bad.
+
+268
+00:27:04,487 --> 00:27:08,490
+Your fortune is gaining
+momentum like a storm.
+
+269
+00:27:17,515 --> 00:27:19,949
+I haven't seen you in a while,
+come in.
+
+270
+00:27:20,918 --> 00:27:24,654
+- Are you accompanying him?
+- Yes.
+
+271
+00:27:24,789 --> 00:27:26,222
+I'm here to see you again.
+
+272
+00:27:26,324 --> 00:27:28,591
+Here, here.
+
+273
+00:27:33,564 --> 00:27:35,231
+- Welcome.
+- Thank you.
+
+274
+00:27:35,232 --> 00:27:37,000
+Come, come...
+
+275
+00:27:37,001 --> 00:27:38,835
+Doctor, I'll be right back.
+
+276
+00:27:38,836 --> 00:27:40,203
+I don't have time, so come.
+
+277
+00:27:40,204 --> 00:27:42,706
+I have to go freshen up.
+I don't want you to hate me.
+
+278
+00:28:05,229 --> 00:28:10,100
+Oh, hey... Do you know who that
+young guy at table 7 is?
+
+279
+00:28:10,835 --> 00:28:13,570
+That's... Mr. Yasujima.
+
+280
+00:28:13,938 --> 00:28:16,906
+- He's Representative Eguchi's secretary.
+- What?
+
+281
+00:28:17,241 --> 00:28:18,641
+He's a representative's
+secretary.
+
+282
+00:28:30,488 --> 00:28:33,523
+{\an8}TOMIO YASUJIMA
+SECRETARY TO REPRESENTATIVE
+
+283
+00:28:32,189 --> 00:28:33,523
+I remember you.
+
+284
+00:28:33,991 --> 00:28:37,127
+I think this is the first time
+we've met.
+
+285
+00:28:37,461 --> 00:28:39,629
+No, we've met.
+
+286
+00:28:41,799 --> 00:28:43,233
+Where have we met?
+
+287
+00:28:43,968 --> 00:28:47,303
+You suddenly jumped out
+into the street.
+
+288
+00:28:47,304 --> 00:28:49,672
+You were running in
+office work clothes.
+
+289
+00:28:55,813 --> 00:28:59,949
+It looked like you were running
+away from a crime scene.
+
+290
+00:29:00,484 --> 00:29:02,385
+You got the wrong person.
+
+291
+00:29:02,386 --> 00:29:04,854
+That wasn't me.
+
+292
+00:29:06,023 --> 00:29:06,856
+Is that so?
+
+293
+00:29:07,191 --> 00:29:08,291
+Yes.
+
+294
+00:29:09,827 --> 00:29:13,229
+I had too much to drink...
+
+295
+00:29:14,198 --> 00:29:15,031
+1
+
+296
+00:29:15,232 --> 00:29:16,366
+Here you are.
+
+297
+00:29:19,603 --> 00:29:20,937
+What's your name?
+
+298
+00:29:22,173 --> 00:29:25,041
+My real name is Motoko.
+
+299
+00:29:25,509 --> 00:29:26,509
+Your real name?
+
+300
+00:29:26,510 --> 00:29:28,344
+Here you are.
+
+301
+00:29:30,080 --> 00:29:33,416
+I'm going to leave
+to start my own place soon.
+
+302
+00:29:33,517 --> 00:29:35,118
+Will you come visit me there?
+
+303
+00:29:36,053 --> 00:29:37,253
+Where?
+
+304
+00:29:37,254 --> 00:29:38,621
+I haven't decided on a place...
+
+305
+00:29:39,957 --> 00:29:41,658
+How am I supposed to visit then?
+
+306
+00:29:41,992 --> 00:29:44,861
+I've decided on the name of
+the place already.
+
+307
+00:29:45,796 --> 00:29:46,796
+Carnet.
+
+308
+00:29:47,531 --> 00:29:48,765
+Carnet?
+
+309
+00:29:49,300 --> 00:29:52,302
+It means "notebook" in French.
+
+310
+00:30:01,078 --> 00:30:05,181
+Rumor has it that you're looking
+for a place to open shop.
+
+311
+00:30:06,550 --> 00:30:08,985
+If it's true, we have to
+celebrate.
+
+312
+00:30:10,020 --> 00:30:11,621
+I'm sorry.
+
+313
+00:30:11,622 --> 00:30:14,624
+I wanted to tell you formally
+after things were finalized.
+
+314
+00:30:14,892 --> 00:30:17,060
+I'm sure.
+
+315
+00:30:17,061 --> 00:30:22,599
+There are schools where graduates
+can open up noodle shops right away.
+
+316
+00:30:24,568 --> 00:30:27,837
+I admire the fact you're doing
+this in under a year.
+
+317
+00:30:28,772 --> 00:30:31,641
+I thought you weren't into men,
+
+318
+00:30:31,642 --> 00:30:34,010
+but you got yourself one
+at my place, huh?
+
+319
+00:30:34,345 --> 00:30:36,279
+No!
+
+320
+00:30:36,614 --> 00:30:38,915
+Let me just make this clear.
+
+321
+00:30:38,916 --> 00:30:41,484
+I don't have anyone
+that's my patron.
+
+322
+00:30:45,422 --> 00:30:47,624
+I see.
+
+323
+00:30:49,994 --> 00:30:51,327
+Dedicate yourself to it.
+
+324
+00:30:51,328 --> 00:30:52,629
+I'm wishing you success.
+
+325
+00:30:54,365 --> 00:30:55,698
+You can stay.
+
+326
+00:31:08,846 --> 00:31:11,548
+Stop crying already!
+
+327
+00:31:36,707 --> 00:31:39,776
+You haven't closed out
+your check yet.
+
+328
+00:31:41,745 --> 00:31:44,681
+- He didn't pay for it?
+- No.
+
+329
+00:31:45,215 --> 00:31:48,318
+- I can't believe it.
+- Even so...
+
+330
+00:31:48,652 --> 00:31:50,320
+Why do I have to pay?
+
+331
+00:31:50,321 --> 00:31:52,221
+Guys usually pay!
+
+332
+00:31:52,556 --> 00:31:53,590
+How much?
+
+333
+00:31:54,325 --> 00:31:56,225
+It's $16.80.
+
+334
+00:32:05,002 --> 00:32:06,736
+Thank you.
+
+335
+00:32:08,339 --> 00:32:09,572
+Do you live here?
+
+336
+00:32:10,140 --> 00:32:12,308
+Yeah... but I don't have
+anywhere to go now.
+
+337
+00:32:12,509 --> 00:32:13,543
+I broke up with him.
+
+338
+00:32:15,079 --> 00:32:16,579
+Then...
+
+339
+00:32:16,614 --> 00:32:18,715
+Do you want to come over
+to my place?
+
+340
+00:32:18,849 --> 00:32:19,916
+What?
+
+341
+00:32:27,456 --> 00:32:29,991
+$300,000 for the key money.
+
+342
+00:32:29,992 --> 00:32:32,360
+$200,000 for the security
+deposit.
+
+343
+00:32:32,361 --> 00:32:34,528
+$100,000 for the interior.
+
+344
+00:32:34,529 --> 00:32:37,264
+$50,000 for the girls' advances.
+
+345
+00:33:58,980 --> 00:34:04,118
+$700,000 of the $1.2 million
+has vanished,
+
+346
+00:34:04,119 --> 00:34:05,553
+but I have no regrets.
+
+347
+00:34:06,688 --> 00:34:10,725
+This is the first tangible thing
+I've gained.
+
+348
+00:34:20,469 --> 00:34:21,736
+It's late already.
+
+349
+00:34:21,737 --> 00:34:24,505
+- Don't go!
+- I have to hurry home.
+
+350
+00:34:25,040 --> 00:34:26,407
+There's a scary demon waiting.
+
+351
+00:34:27,576 --> 00:34:29,977
+I'll come again, I promise.
+
+352
+00:34:31,780 --> 00:34:33,748
+- Going home already?
+- I've run out of time.
+
+353
+00:34:34,049 --> 00:34:35,483
+We'll miss you.
+
+354
+00:34:36,685 --> 00:34:37,885
+Thank you.
+
+355
+00:34:43,158 --> 00:34:45,159
+I like the way your place feels.
+
+356
+00:34:45,293 --> 00:34:48,229
+It's a tiny place, but I look
+forward to your patronage.
+
+357
+00:34:48,330 --> 00:34:51,265
+- I'll be back.
+- Thank you, take care.
+
+358
+00:34:54,369 --> 00:34:55,402
+CONGRATULATIONS
+- KENJI NARABAYASHI
+
+359
+00:34:55,437 --> 00:34:56,470
+CONGRATULATIONS
+- YUTAKA TODO
+
+360
+00:34:58,206 --> 00:34:59,673
+Proprietress...
+
+361
+00:35:00,208 --> 00:35:01,842
+Proprietress!
+
+362
+00:35:03,211 --> 00:35:06,847
+Doctor! Welcome.
+
+363
+00:35:07,015 --> 00:35:08,482
+Congratulations on
+the grand opening.
+
+364
+00:35:08,850 --> 00:35:10,050
+I'm so happy you're here.
+
+365
+00:35:10,852 --> 00:35:12,853
+Keep it a secret from
+Shokudai's proprietress.
+
+366
+00:35:13,221 --> 00:35:13,721
+Of course.
+
+367
+00:35:13,722 --> 00:35:17,091
+I brought a good one along
+as a gift.
+
+368
+00:35:17,092 --> 00:35:18,159
+Really?
+
+369
+00:35:20,228 --> 00:35:20,928
+Hashida... Hashida-chan.
+
+370
+00:35:21,263 --> 00:35:22,429
+Hashida-chan!
+
+371
+00:35:24,166 --> 00:35:25,399
+This is the proprietress.
+
+372
+00:35:25,400 --> 00:35:27,802
+- Nice to meet you.
+- Welcome.
+
+373
+00:35:27,803 --> 00:35:30,004
+It's new business!
+
+374
+00:35:30,338 --> 00:35:31,705
+Please come in.
+
+375
+00:35:32,674 --> 00:35:34,108
+I'm so glad you came!
+
+376
+00:35:40,048 --> 00:35:42,349
+I'm Motoko, the proprietress.
+
+377
+00:35:43,451 --> 00:35:45,586
+He's Hashida-kun.
+
+378
+00:35:45,887 --> 00:35:47,888
+He's the chairman of the board
+at a preparatory school.
+
+379
+00:35:48,623 --> 00:35:51,425
+He's young, but quite capable.
+
+380
+00:35:51,426 --> 00:35:52,593
+TSUNEO HASHIDA
+
+381
+00:35:52,594 --> 00:35:54,895
+CHAIRMAN OF THE BOARD, HASHIDA
+MEDICAL PREPARATORY SCHOOL
+
+382
+00:35:55,430 --> 00:35:56,530
+That famous place?
+
+383
+00:35:56,898 --> 00:35:59,099
+I don't compare to
+Doctor Narabayashi.
+
+384
+00:36:03,305 --> 00:36:04,839
+This is Tsuneo Hashida.
+
+385
+00:36:05,407 --> 00:36:10,075
+This man also has multiple
+fake accounts at Torin Bank.
+
+386
+00:36:10,478 --> 00:36:15,249
+Our school will offer all of our
+support for the students.
+
+387
+00:36:15,250 --> 00:36:17,384
+It's a fusion of education
+and business.
+
+388
+00:36:17,385 --> 00:36:20,521
+In other words, it's called
+education business planning.
+
+389
+00:36:21,089 --> 00:36:23,524
+This is my motto.
+
+390
+00:36:23,525 --> 00:36:28,896
+We're contributing to the medical
+field by making a profit.
+
+391
+00:36:29,264 --> 00:36:32,499
+I'm always in awe of your
+marvelous building.
+
+392
+00:36:36,271 --> 00:36:37,471
+Excuse me.
+
+393
+00:36:39,007 --> 00:36:40,207
+Hello?
+
+394
+00:36:42,344 --> 00:36:45,546
+Why do these parents want
+their kids to be doctors?
+
+395
+00:36:45,747 --> 00:36:49,450
+You wouldn't have any business
+if they didn't.
+
+396
+00:36:51,720 --> 00:36:53,520
+Proprietress...
+
+397
+00:36:53,521 --> 00:36:57,391
+A customer wouldn't let go
+of my hand when I saw him off.
+
+398
+00:36:57,425 --> 00:36:58,559
+What am I supposed to do?
+
+399
+00:36:58,560 --> 00:37:01,729
+Namiko-san, please introduce
+yourself first.
+
+400
+00:37:02,464 --> 00:37:03,731
+I'm sorry!
+
+401
+00:37:03,732 --> 00:37:06,734
+I'm Namiko. It's my first time
+working in Ginza.
+
+402
+00:37:06,735 --> 00:37:08,202
+The proprietress is always
+scolding me.
+
+403
+00:37:08,536 --> 00:37:11,238
+Don't be too tough on her.
+
+404
+00:37:11,573 --> 00:37:14,008
+- I'm sorry...
+- She's not tough on me at all.
+
+405
+00:37:14,009 --> 00:37:16,510
+She saved me, too.
+
+406
+00:37:16,878 --> 00:37:18,145
+I love you, Proprietress.
+
+407
+00:37:18,146 --> 00:37:19,880
+I'm sorry for her lack
+of manners.
+
+408
+00:37:19,881 --> 00:37:22,750
+Don't worry. She's energetic.
+
+409
+00:37:24,085 --> 00:37:26,153
+I don't like gloomy girls.
+
+410
+00:37:26,154 --> 00:37:28,389
+The doctor likes you
+so come here.
+
+411
+00:37:28,623 --> 00:37:29,356
+Right away.
+
+412
+00:37:29,357 --> 00:37:32,192
+- You're coming here.
+- No...!
+
+413
+00:37:35,330 --> 00:37:36,463
+Excuse me, Proprietress.
+
+414
+00:37:37,098 --> 00:37:38,832
+Shokudai's proprietress is here.
+
+415
+00:37:39,167 --> 00:37:41,368
+- I'm Namiko.
+- Excuse me.
+
+416
+00:37:44,306 --> 00:37:46,340
+It's nice to see you.
+
+417
+00:37:46,408 --> 00:37:47,875
+Congratulations on
+the grand opening.
+
+418
+00:37:47,876 --> 00:37:50,411
+Thank you very much.
+
+419
+00:37:50,412 --> 00:37:53,280
+- Please, have a seat.
+- I can't, I'm busy.
+
+420
+00:37:56,351 --> 00:37:57,151
+Oh, my.
+
+421
+00:37:57,686 --> 00:38:02,623
+- Doctor Narabayashi's here?
+- He's come to congratulate me.
+
+422
+00:38:06,594 --> 00:38:09,496
+She seems to be good.
+
+423
+00:38:10,031 --> 00:38:12,433
+Really? She's brand new.
+
+424
+00:38:12,467 --> 00:38:14,969
+Those types are better than
+prideful, pretty ones.
+
+425
+00:38:15,303 --> 00:38:18,672
+She was meant to be
+in this business.
+
+426
+00:38:19,007 --> 00:38:19,606
+Right.
+
+427
+00:38:22,377 --> 00:38:25,412
+But those types of girls...
+
+428
+00:38:25,413 --> 00:38:26,246
+Yes?
+
+429
+00:38:29,217 --> 00:38:30,718
+Oh, never mind.
+
+430
+00:38:31,052 --> 00:38:32,987
+I have to head back.
+
+431
+00:38:32,988 --> 00:38:34,154
+Are you leaving already?
+
+432
+00:38:34,723 --> 00:38:36,890
+Thank you for visiting.
+
+433
+00:38:36,891 --> 00:38:39,193
+- Don't mind me.
+- Thank you very much.
+
+434
+00:39:13,643 --> 00:39:19,348
+Proprietress, Hashida loves
+women, so be careful.
+
+435
+00:39:19,916 --> 00:39:23,318
+Be careful? But you're the one
+that brought him over.
+
+436
+00:39:23,553 --> 00:39:26,655
+That's why I have the responsibility
+to let you know.
+
+437
+00:39:26,990 --> 00:39:29,458
+Well, what about you, Doctor?
+
+438
+00:39:29,559 --> 00:39:33,328
+Me? I'm a square.
+
+439
+00:39:38,701 --> 00:39:40,702
+- Fatty tuna and uni, please.
+- Yes, ma'am.
+
+440
+00:39:43,706 --> 00:39:45,307
+Proprietress...
+
+441
+00:39:49,245 --> 00:39:51,747
+Hurry, Doctor!
+
+442
+00:40:00,256 --> 00:40:01,523
+Okay...
+
+443
+00:40:01,624 --> 00:40:04,927
+- See you later, Proprietress.
+- Thank you very much.
+
+444
+00:40:04,928 --> 00:40:06,228
+Take care.
+
+445
+00:40:07,063 --> 00:40:08,563
+- Please come again.
+- Bye.
+
+446
+00:40:08,798 --> 00:40:09,698
+Thank you.
+
+447
+00:40:13,269 --> 00:40:15,270
+He requested me to
+accompany him.
+
+448
+00:40:15,939 --> 00:40:17,606
+That's great news.
+
+449
+00:40:17,607 --> 00:40:22,711
+Dr. Narabayashi is an important
+client of Carnet.
+
+450
+00:40:22,712 --> 00:40:25,547
+- Treat him well.
+- Got it.
+
+451
+00:40:26,115 --> 00:40:28,083
+That taxi is empty.
+
+452
+00:40:28,084 --> 00:40:29,851
+Please wait here.
+
+453
+00:41:01,250 --> 00:41:02,217
+What is it, sir?
+
+454
+00:41:03,953 --> 00:41:08,490
+You run as the candidate
+for the next election.
+
+455
+00:41:08,491 --> 00:41:09,458
+That's best.
+
+456
+00:41:11,194 --> 00:41:12,494
+Yes, sir.
+
+457
+00:41:13,062 --> 00:41:14,196
+Do you dislike the idea?
+
+458
+00:41:14,731 --> 00:41:15,998
+No...
+
+459
+00:41:15,999 --> 00:41:17,566
+It's not that.
+
+460
+00:41:22,505 --> 00:41:25,240
+Eguchi's widow is planning
+to be the candidate, right?
+
+461
+00:41:27,777 --> 00:41:29,211
+None of that matters.
+
+462
+00:41:30,747 --> 00:41:34,549
+{\an8}SHOJI HASEGAWA
+SHINYEI TRADING DIRECTOR
+
+463
+00:41:31,447 --> 00:41:35,817
+I'll inform the Secretary
+General tomorrow.
+
+464
+00:41:37,353 --> 00:41:39,321
+He's the one that told me
+to give him a call.
+
+465
+00:41:39,689 --> 00:41:41,456
+You knew that was my client!
+
+466
+00:41:41,791 --> 00:41:43,859
+Well, sorry.
+
+467
+00:41:43,860 --> 00:41:46,862
+I didn't see Misato's name,
+
+468
+00:41:46,863 --> 00:41:48,597
+so I didn't think he was
+anyone's client.
+
+469
+00:41:48,698 --> 00:41:50,799
+You were Misato's helper.
+
+470
+00:41:50,800 --> 00:41:52,067
+What's with that attitude?
+
+471
+00:41:52,635 --> 00:41:54,603
+I earn more nowadays.
+
+472
+00:41:54,771 --> 00:41:56,371
+You're full of it!
+
+473
+00:41:56,372 --> 00:41:58,707
+- Don't talk to me like that!
+- What are you doing?
+
+474
+00:41:58,708 --> 00:42:00,442
+- Stop it.
+- Proprietress
+
+475
+00:42:00,443 --> 00:42:03,145
+Namiko was messing around
+with Misato's client.
+
+476
+00:42:03,146 --> 00:42:05,180
+I'm just doing my job earnestly.
+
+477
+00:42:05,515 --> 00:42:07,649
+You'll sleep with anyone though.
+
+478
+00:42:07,784 --> 00:42:09,518
+- What did you say?!
+- You heard me!
+
+479
+00:42:10,453 --> 00:42:12,888
+Stop it. Come with me, Nami.
+
+480
+00:42:12,889 --> 00:42:14,356
+Why just me?!
+
+481
+00:42:16,526 --> 00:42:18,660
+Your actions have been
+intolerable lately.
+
+482
+00:42:18,661 --> 00:42:20,962
+You start fights with everyone
+and you're always late.
+
+483
+00:42:32,842 --> 00:42:36,511
+ONE MONTH LATER
+
+484
+00:42:36,979 --> 00:42:38,647
+Oh, wow!
+
+485
+00:42:39,148 --> 00:42:41,750
+I heard you can see the fireworks
+from Jingu in the summer.
+
+486
+00:42:41,984 --> 00:42:43,785
+Do you like it?
+
+487
+00:42:44,854 --> 00:42:47,656
+Do I really get to live here?
+
+488
+00:42:48,758 --> 00:42:51,259
+As long as that's what you wish.
+
+489
+00:42:51,828 --> 00:42:54,429
+It's like a dream come true.
+
+490
+00:42:55,431 --> 00:42:58,233
+You really like it, huh?
+
+491
+00:43:15,618 --> 00:43:17,552
+I'm sorry, Proprietress.
+
+492
+00:43:18,921 --> 00:43:20,689
+I was just about to leave.
+
+493
+00:43:22,425 --> 00:43:23,925
+- What did you want to discuss?
+- Welcome.
+
+494
+00:43:23,926 --> 00:43:25,660
+Ice coffee, please.
+
+495
+00:43:27,563 --> 00:43:32,934
+Proprietress, I have plans
+to open my own place.
+
+496
+00:43:34,937 --> 00:43:36,538
+Congratulations.
+
+497
+00:43:36,606 --> 00:43:38,440
+Do you honestly think that?
+
+498
+00:43:38,674 --> 00:43:41,276
+Of course, that's our goal
+as women working in Ginza.
+
+499
+00:43:42,478 --> 00:43:43,478
+Where is it going to be?
+
+500
+00:43:43,880 --> 00:43:45,514
+In Ginza, of course.
+
+501
+00:43:45,815 --> 00:43:47,482
+- Which district?
+- Seventh District.
+
+502
+00:43:47,483 --> 00:43:49,851
+That's really close.
+
+503
+00:43:50,820 --> 00:43:53,588
+Actually, it'll be right above
+Carnet.
+
+504
+00:43:55,525 --> 00:43:56,491
+What?
+
+505
+00:43:57,026 --> 00:43:59,127
+It's on the fifth floor,
+two floors above Carnet.
+
+506
+00:43:59,128 --> 00:44:02,931
+I'm going to purchase the space
+where Baden Baden is right now.
+
+507
+00:44:04,133 --> 00:44:06,601
+Nami-chan, you...
+
+508
+00:44:07,170 --> 00:44:09,070
+Don't you have any manners?
+
+509
+00:44:10,006 --> 00:44:12,274
+I feel a bit guilty,
+
+510
+00:44:12,275 --> 00:44:14,843
+and it's also been on
+Dr. Narabayashi's mind, too.
+
+511
+00:44:14,844 --> 00:44:17,512
+But I had no choice since it's
+good place for a good price.
+
+512
+00:44:18,047 --> 00:44:20,282
+So Dr. Narabayashi's the one
+paying for it, huh?
+
+513
+00:44:20,850 --> 00:44:21,883
+That's right.
+
+514
+00:44:22,185 --> 00:44:25,187
+Baden Baden is a bigger space
+than Carnet.
+
+515
+00:44:25,188 --> 00:44:28,056
+We'll end up with huge losses.
+
+516
+00:44:29,125 --> 00:44:32,861
+I'll remind my clients to
+stop by Carnet.
+
+517
+00:44:34,597 --> 00:44:38,934
+Do you realize what
+you're saying?
+
+518
+00:44:39,669 --> 00:44:41,703
+How annoying.
+
+519
+00:44:41,704 --> 00:44:45,073
+If you didn't want him to be taken
+away, you should've slept with him.
+
+520
+00:44:52,615 --> 00:44:53,515
+What are you doing?
+
+521
+00:44:54,884 --> 00:44:56,952
+I want nothing to do with you!
+
+522
+00:44:59,889 --> 00:45:01,489
+I'll annihilate Carnet.
+
+523
+00:45:02,625 --> 00:45:04,159
+Give it your best shot.
+
+524
+00:45:05,494 --> 00:45:10,198
+I'm not playing games like you.
+
+525
+00:45:20,743 --> 00:45:22,577
+What are you all staring at?!
+
+526
+00:45:22,578 --> 00:45:24,713
+Pay if you're going to stare!
+
+527
+00:45:28,517 --> 00:45:32,020
+How I spend my money
+is my business!
+
+528
+00:45:36,158 --> 00:45:37,692
+Stop acting like you're my wife.
+
+529
+00:45:39,528 --> 00:45:42,430
+- I just...
+- Don't talk back!
+
+530
+00:45:44,567 --> 00:45:47,235
+That's terrible.
+
+531
+00:45:47,603 --> 00:45:50,405
+I wonder what's happened to
+Dr. Narabayashi.
+
+532
+00:45:51,807 --> 00:45:56,678
+It sounds like he has
+significant other.
+
+533
+00:46:00,049 --> 00:46:03,451
+He's had a partner for
+20 or so years.
+
+534
+00:46:03,452 --> 00:46:06,087
+She's a drab lady that's his
+head nurse.
+
+535
+00:46:07,223 --> 00:46:11,259
+His wife's been hospitalized
+all these years so I understand.
+
+536
+00:46:13,763 --> 00:46:16,498
+Should I talk to Dr. Narabayashi
+myself?
+
+537
+00:46:17,233 --> 00:46:23,104
+No... I don't want it to taint
+your relationship with him.
+
+538
+00:46:23,105 --> 00:46:24,572
+I'd rather...
+
+539
+00:46:29,512 --> 00:46:32,280
+It's Namiko's fault.
+
+540
+00:46:34,617 --> 00:46:38,186
+But it's my fault for letting
+Namiko get conceited.
+
+541
+00:46:44,126 --> 00:46:45,727
+I'm sorry!
+
+542
+00:46:45,728 --> 00:46:49,230
+I just needed someone
+to listen to me.
+
+543
+00:46:50,399 --> 00:46:52,634
+I didn't have anyone else
+to turn to.
+
+544
+00:46:57,373 --> 00:46:58,273
+All right...
+
+545
+00:47:00,810 --> 00:47:04,713
+I'll offer my assistance to you.
+
+546
+00:47:06,048 --> 00:47:10,418
+Nothing is impossible when
+I reach out to my network.
+
+547
+00:47:10,419 --> 00:47:13,088
+I'm well acquainted with
+everyone in power.
+
+548
+00:47:14,423 --> 00:47:17,659
+Doctors, lawyers, politicians,
+and accountants...
+
+549
+00:47:20,763 --> 00:47:22,564
+Preparatory school instructors, too.
+
+550
+00:47:27,103 --> 00:47:29,838
+Keep that smile on your face,
+Proprietress.
+
+551
+00:47:32,174 --> 00:47:34,309
+Don't worry, I'm with you.
+
+552
+00:47:35,244 --> 00:47:36,745
+You'll be all right.
+
+553
+00:47:39,281 --> 00:47:41,916
+Let's go to Hayama
+together sometime.
+
+554
+00:47:43,452 --> 00:47:45,787
+I wasn't able to go this summer.
+
+555
+00:47:45,788 --> 00:47:48,356
+My cruiser must be covered
+in rust.
+
+556
+00:47:52,728 --> 00:47:54,229
+Tell them I'm not here.
+
+557
+00:47:54,964 --> 00:47:56,731
+Pardon me.
+
+558
+00:47:56,732 --> 00:47:59,100
+You have a call from
+President Hasegawa.
+
+559
+00:47:59,869 --> 00:48:01,503
+All right...
+
+560
+00:48:01,504 --> 00:48:03,104
+I'll be right back.
+
+561
+00:48:43,446 --> 00:48:45,213
+Hello.
+
+562
+00:48:46,382 --> 00:48:48,049
+- What's going on here?
+- Proprietress...
+
+563
+00:48:48,050 --> 00:48:50,785
+Rika-san and Asuka-san
+both said they're quitting.
+
+564
+00:48:50,920 --> 00:48:52,921
+I can't contact
+some other girls, too.
+
+565
+00:48:54,056 --> 00:48:54,823
+It must be Namiko's doing.
+
+566
+00:48:55,157 --> 00:48:57,192
+We were invited to come, too.
+
+567
+00:48:57,259 --> 00:48:59,694
+She acted like we never got
+into an argument.
+
+568
+00:48:59,795 --> 00:49:01,596
+There's something wrong
+with her.
+
+569
+00:49:01,931 --> 00:49:04,132
+The rest of the girls were
+lured by money and went.
+
+570
+00:49:04,133 --> 00:49:05,867
+Her offer was irresistible.
+
+571
+00:49:05,868 --> 00:49:07,902
+Dr. Narabayashi's backing
+her, isn't he?
+
+572
+00:49:08,037 --> 00:49:09,337
+That's right.
+
+573
+00:49:09,371 --> 00:49:14,242
+So, we won't be getting the money
+he used to spend anymore.
+
+574
+00:49:14,276 --> 00:49:16,678
+That's $20,000 less per month.
+
+575
+00:49:17,413 --> 00:49:20,548
+The problem's not with
+the revenue but my reputation.
+
+576
+00:49:21,484 --> 00:49:23,251
+You know some scouts, right?
+
+577
+00:49:23,385 --> 00:49:25,653
+Yes, but we open in an hour.
+
+578
+00:49:26,188 --> 00:49:28,690
+Try to gather some girls even
+if it'll cost us.
+
+579
+00:49:28,691 --> 00:49:29,290
+Yes, ma'am.
+
+580
+00:49:29,291 --> 00:49:32,760
+- Be sure to contact your clients.
+- Yes, ma'am.
+
+581
+00:49:38,634 --> 00:49:41,135
+This is a battle between
+two women.
+
+582
+00:49:41,904 --> 00:49:44,572
+I'm going to crush her.
+
+583
+00:49:46,308 --> 00:49:48,109
+It looks great.
+
+584
+00:49:50,012 --> 00:49:51,746
+Hey! Don't run.
+
+585
+00:49:52,114 --> 00:49:53,014
+Excuse me.
+
+586
+00:49:54,984 --> 00:49:57,018
+Doctor!
+
+587
+00:50:05,361 --> 00:50:07,028
+- Say...
+- Yes?
+
+588
+00:50:07,029 --> 00:50:09,330
+Are you sure about opening here?
+
+589
+00:50:10,666 --> 00:50:12,500
+What is this, all of a sudden?
+
+590
+00:50:13,035 --> 00:50:16,871
+It'd be awkward if I bump into
+Carnet's proprietress.
+
+591
+00:50:18,007 --> 00:50:21,075
+I can't do anything if I get
+bogged down thinking about her.
+
+592
+00:50:21,410 --> 00:50:22,577
+True.
+
+593
+00:50:22,912 --> 00:50:26,481
+We'll need to leave
+to go to a meeting.
+
+594
+00:50:26,515 --> 00:50:27,982
+Okay, thanks.
+
+595
+00:50:29,318 --> 00:50:32,987
+Doctor, all you think about
+is the proprietress.
+
+596
+00:50:32,988 --> 00:50:34,656
+Do you have feelings for her?
+
+597
+00:50:34,657 --> 00:50:37,659
+No... Not at all!
+
+598
+00:50:37,660 --> 00:50:39,561
+No, you do.
+
+599
+00:50:39,895 --> 00:50:42,196
+You like her more than me!
+
+600
+00:50:42,364 --> 00:50:44,499
+What are you saying?
+
+601
+00:50:44,500 --> 00:50:46,234
+Listen...
+
+602
+00:50:46,969 --> 00:50:53,408
+There's no one else I felt
+so compelled to do this much for.
+
+603
+00:50:54,810 --> 00:50:56,477
+Really?
+
+604
+00:50:57,246 --> 00:50:58,479
+Really.
+
+605
+00:50:58,581 --> 00:51:00,949
+- That makes me so happy!
+- Nami-chan!
+
+606
+00:51:30,323 --> 00:51:31,657
+Good morning.
+
+607
+00:51:31,991 --> 00:51:32,958
+Good morning.
+
+608
+00:52:47,767 --> 00:52:51,436
+If there's something you want to
+tell me, go ahead.
+
+609
+00:52:59,011 --> 00:53:06,785
+I'm sick and tired of your
+gloomy attitude.
+
+610
+00:53:09,122 --> 00:53:10,388
+Don't cry.
+
+611
+00:53:11,357 --> 00:53:12,390
+I don't want to see that.
+
+612
+00:53:14,327 --> 00:53:15,427
+Doctor!
+
+613
+00:53:15,962 --> 00:53:17,229
+You have an operation today.
+
+614
+00:53:18,164 --> 00:53:19,631
+Reschedule it somehow!
+
+615
+00:53:20,366 --> 00:53:21,833
+Isn't that why you're
+the head nurse?
+
+616
+00:53:36,749 --> 00:53:39,451
+Ichiko Nakaoka.
+
+617
+00:53:39,485 --> 00:53:45,056
+She's Narabayashi's mistress
+and manages his fake account.
+
+618
+00:53:47,794 --> 00:53:53,131
+I'm amazed at how much she'd
+dedicate herself to a man.
+
+619
+00:54:20,026 --> 00:54:21,626
+Kyoko!
+
+620
+00:54:28,768 --> 00:54:32,037
+Narabayashi Cosmetic Clinic.
+
+621
+00:54:32,772 --> 00:54:36,174
+I apologize for the sudden
+phone call.
+
+622
+00:54:36,175 --> 00:54:43,648
+This is Haraguchi, the proprietress
+of Carnet in Ginza.
+
+623
+00:54:44,584 --> 00:54:46,351
+Am I speaking to the head nurse?
+
+624
+00:54:47,119 --> 00:54:47,986
+Yes...
+
+625
+00:54:48,921 --> 00:54:54,492
+I'm calling to offer an apology.
+
+626
+00:54:55,261 --> 00:54:56,294
+Apology?
+
+627
+00:54:57,230 --> 00:55:03,702
+Dr. Narabayashi is a frequent
+client at my bar.
+
+628
+00:55:03,703 --> 00:55:07,906
+But there's a certain hostess
+by the name of Namiko.
+
+629
+00:55:09,141 --> 00:55:11,243
+Long story short...
+
+630
+00:55:11,244 --> 00:55:14,279
+It seems like Namiko's made
+him go crazy.
+
+631
+00:55:15,882 --> 00:55:20,085
+Um... I'm not sure what you're
+talking about.
+
+632
+00:55:20,620 --> 00:55:24,055
+Namiko's opening a new place
+in Ginza soon.
+
+633
+00:55:24,056 --> 00:55:29,160
+It seems like he's the one
+paying for all the expenses.
+
+634
+00:55:29,896 --> 00:55:35,033
+I also hear that he's purchased
+a lovely condominium for her.
+
+635
+00:55:35,968 --> 00:55:40,839
+The total cost for both
+is around $2 million.
+
+636
+00:55:43,376 --> 00:55:47,712
+I'll be coming nearby
+for some business.
+
+637
+00:55:49,448 --> 00:55:53,585
+You don't need to come
+if you're busy.
+
+638
+00:55:53,586 --> 00:55:55,053
+But I'll be waiting.
+
+639
+00:55:56,188 --> 00:55:58,156
+- Um.
+- Yes?
+
+640
+00:55:59,091 --> 00:56:06,031
+Can you tell me more about
+this Namiko person?
+
+641
+00:56:13,539 --> 00:56:19,344
+Namiko and I opened our own places
+after a short time in Ginza.
+
+642
+00:56:20,279 --> 00:56:25,417
+I embezzled $1.2 million from the
+bank I worked at for 10 years.
+
+643
+00:56:26,953 --> 00:56:32,457
+She tricked a man into spending
+$2 million in less than 2 months.
+
+644
+00:56:33,993 --> 00:56:36,695
+We may appear to be similar
+on the surface.
+
+645
+00:56:36,696 --> 00:56:38,196
+But we're not alike at all.
+
+646
+00:56:41,534 --> 00:56:45,070
+I'm not going to lose
+this battle.
+
+647
+00:56:46,238 --> 00:56:49,074
+I cannot lose.
+
+648
+00:58:27,440 --> 00:58:30,708
+Could you sneak out the books
+from Narabayashi Clinic?
+
+649
+00:58:31,043 --> 00:58:32,010
+The secret account?
+
+650
+00:58:32,111 --> 00:58:34,379
+- Name a price.
+- $500,000.
+
+651
+00:58:34,380 --> 00:58:36,247
+I'll never let go
+of what I've gained!
+
+652
+00:58:36,248 --> 00:58:38,116
+I won't regret it and
+won't apologize for it!
+
+653
+00:58:38,117 --> 00:58:39,116
+Get out of here!
+

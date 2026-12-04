@@ -1,0 +1,162 @@
+NGUYÊN TẮC & QUY TRÌNH DỊCH / SỬA / TỐI ƯU PHỤ ĐỀ
+PHIM: 女系家族 (Nyokei Kazoku / Gia Tộc Mẫu Hệ, 2005)
+Công cụ biên tập: Aegisub / Subtitle Edit
+(Bản hợp nhất, cập nhật theo các tập 1-6 đã chốt. Mục nào đánh dấu [quan sát] là quy ước rút ra từ bản chốt
+của user, chưa kiểm lại với JA.)
+
+======================================================================
+1. NGUYÊN TẮC CỐT LÕI
+======================================================================
+1. JA là nguồn chuẩn; JA mâu thuẫn ZH/EN thì theo JA. ZH/EN chỉ để đối chiếu, gỡ chỗ JA mờ, đoán người nói
+   (ZH/EN hay thoát ý, thêm, bớt, sai).
+2. Bám sát JA: không thêm ý, không đoán chi tiết JA không có (lỗi đã gặp: "cáo ốm", "tâm huyết", "hoa hồng", "chiếc khăn"
+   thực ra là điện thoại). Vật/chi tiết JA chỉ nói あれ/これ -> phải xem hình, ghi vào danh sách "chưa chắc".
+3. Không rõ người nói / không rõ ý: đọc cả đoạn xung quanh + xem ZH. KHÔNG hỏi user từng chỗ; gom danh sách "chưa chắc"
+   ngắn ở cuối bài.
+4. Xưng hô theo quan hệ + cảm xúc + hoàn cảnh (riêng tư / công khai / đang giận), thống nhất xuyên suốt cả phim.
+5. KHÔNG dùng "ngài" (dùng ông / anh / anh ấy / chức danh).
+6. Chỗ lặp lại (thoại nhắc lại, hồi tưởng, tên gọi) phải giống nhau y hệt.
+7. Giữ chữ viết tắt/kiểu nói tắt tiếng Nhật nếu user đã dùng.
+8. Cách làm việc với user:
+   - Câu hỏi nghiệp vụ -> trả lời bằng chữ ("dòng # -> sửa thế nào"), không gửi/sửa file.
+   - User bảo "xuất/đưa file" -> xuất ngay; đề xuất của mình mặc định được áp dụng, không hỏi lại từng cái.
+   - Chưa rà hết thì nói rõ đã rà đến đâu. Việc lâu thì báo trạng thái 1 câu.
+   - Kết quả: file + 1-2 câu + danh sách ngắn chỗ chưa chắc (nếu có).
+   - Khi user chốt bản cuối: so sánh với bản mình sửa, cập nhật file này (xưng hô, ngắt dòng, từ dùng).
+
+======================================================================
+2. ĐỊNH DẠNG PHỤ ĐỀ
+======================================================================
+1. Không nhãn người nói, không ghi chú âm thanh.
+2. Entry rỗng, ♪, cười, thở dài, hít thở, chỉ-có-cue: XOÁ HẲN (không giữ entry trống).
+   Câu đáp ngắn thật ("Ừ.", "Vâng", "Dạ") thì GIỮ; chỉ chỉnh chữ/giờ cho khớp STT/OCR.
+3. Tối đa 2 dòng/entry. Mỗi dòng ~60-62 ký tự; cả câu <= ~62 thì gộp 1 dòng.
+   Câu dài hơn thì tách 2 dòng cân bằng (mỗi dòng ~30-45 ký tự): ưu tiên sau dấu , . ? ! : " hoặc trước từ nối;
+   tránh cắt giữa từ ghép (tuân|thủ), tránh để dòng 2 chỉ còn 1-2 từ lẻ.
+   [quan sát] Tập 6 có vài câu 1 dòng dài 63-88 ký tự: ngoại lệ khi cần giữ ý/giờ, không phải chuẩn.
+4. Entry quá dài (>~100 ký tự) hoặc có 2 ý/2 lượt thoại: tách thành 2 entry, giờ theo STT/OCR; hoặc rút gọn từ thừa
+   nhưng giữ đủ ý JA.
+5. Hai người nói trong một entry: 2 dòng, KHÔNG gạch đầu dòng. Không dùng 〈 〉 quanh lời dẫn truyện.
+6. Dấu ba chấm viết "..." (không dùng "…"); số 1,5%; giờ "1 giờ chiều".
+7. Thoại bị ngắt giữa chừng thì giữ đúng câu bị ngắt ở entry riêng (vd "Chính chị mới...").
+8. Chữ trên màn hình - GIỮ, theo mẫu:
+   - Mở đầu tập (style riêng): "Gia Tộc Mẫu Hệ\NTập N".
+   - Địa điểm / thời gian / cơ sở (style riêng): cụm danh từ ngắn, không dấu chấm cuối:
+     "Thành phố Noshiro, tỉnh Akita", "6 năm trước, Tokyo", "Bệnh viện Tư thục Phụ nữ Sakagami".
+   - Thẻ nhân vật (chỉ ở lần xuất hiện đầu, tập 1): 1 dòng "Chức danh - Tên", chú thích dòng 2 trong ngoặc:
+     "Giám đốc điều hành Yajima Shoji - Ono Uichi\N(Cánh tay phải thân tín)";
+     "Thường vụ Yajima Shoji - Yajima Ryoukichi\N(Rể ở rể của Chizu)". Rể ở rể ghi đủ họ Yajima.
+9. Tên người Nhật giữ thứ tự Nhật; mỗi tên chốt 1 cách viết (Yoshizo, Ryoukichi, Uichi, Umemura...).
+10. Số/ngày/tiền/niên hiệu kiểm lại phép tính: Heisei 16 = 2004; 2500万円 = 25 triệu yên;
+    来月の五日日曜日 = Chủ nhật mùng 5 tháng sau.
+
+======================================================================
+3. TIMING (STT + OCR làm chuẩn)
+======================================================================
+Chuẩn: JA STT (giọng nói) VÀ JA OCR (chữ trên video) - cả hai đều quan trọng. STT sát giọng nhưng có khúc nghe
+không ra / thiếu / gộp; OCR bù khúc thiếu. Cả hai có thể nhiễu (rác, dòng lặp) -> chỉ lấy mốc đáng tin.
+Quyết định cho TỪNG dòng:
+1. Đối chiếu nội dung dòng với mốc STT và OCR.
+2. Ứng viên giờ: EN (sau khi cộng độ lệch), ZH, giờ file Việt hiện có.
+3. Nguồn nào KHỚP hoặc lệch rất ít với STT/OCR (tham khảo <= ~0.3-0.5 s) thì lấy; EN và ZH đều lệch thì lấy thẳng
+   giờ STT/OCR.
+4. Tinh chỉnh theo STT/OCR: start sát lúc bắt đầu nói, end sát lúc hết thoại (có thể kéo thêm chút để kịp đọc nếu không
+   chồng dòng sau).
+5. STT không nghe ra -> dựa OCR; cả hai thiếu -> dùng giờ nguồn khớp tốt nhất gần đó và đánh dấu để user kiểm tra.
+6. Tính độ lệch trượt (median) của EN/ZH so với STT/OCR theo từng đoạn; nếu lệch đổi theo phân đoạn (cắt cảnh, trôi)
+   thì xử lý riêng, không dùng một độ lệch chung cho cả tập (vd EN ≈ ZH - 6.2 s; STT ≈ ZH - 0~2 s: phải kiểm lại ở cuối tập).
+7. Sau khi căn: start tăng dần, end > start, không chồng, đủ thời lượng đọc.
+8. Không có JA CC chính thức -> không so chữ giữa các ngôn ngữ bằng code, căn theo thời gian; ZH làm khung phân đoạn
+   khi JA gộp. Chỉ chỉnh timing khi user yêu cầu hoặc file chưa có timing chuẩn.
+Kỹ thuật căn tự động (khi cần): khớp theo văn bản (similarity >= 0.6, dài <= 6 s, cửa sổ ±8 s), điểm neo mỗi >= 20 s,
+nội suy tuyến tính, median trượt (cửa sổ 15), rồi sửa chồng lấn.
+
+======================================================================
+4. THUẬT NGỮ
+======================================================================
+- 社長 -> chủ tịch (đã mất: cố chủ tịch; người sẽ lên: chủ tịch kế nhiệm); 専務 -> giám đốc điều hành; 常務 -> thường vụ.
+  Chức danh dùng để xưng hô thì VIẾT HOA ("Thưa Giám đốc điều hành", "Chào Thường vụ"); danh từ chung thì viết thường.
+- 矢島商事 -> Yajima Shoji (công ty); 矢島屋 -> "Yajimaya" khi là tên cửa hàng/thương hiệu, "nhà Yajima" khi là gia tộc.
+- 女系家族 -> gia tộc mẫu hệ; 婿養子 -> rể ở rể; 親族会議 -> họp thân tộc; 総領娘 -> trưởng nữ;
+  家つき娘 -> con gái nhà chính; 本宅 -> nhà chính; 分家 -> chi thứ; 敵 -> kẻ địch.
+- 遺言執行者 -> người thi hành di chúc; 一札 -> giấy cam kết; 弁護士 -> luật sư; ふた七日 -> tuần thất thứ hai (14 ngày).
+- デパート -> cửa hàng bách hóa; hệ thống: "Bách hóa Sobu" (chi nhánh Yurakucho, Tsudanuma).
+- 泥棒ネコ -> "con mèo ăn vụng" (không lẫn "hồ ly"); 込み入った -> phức tạp (không phải "quan trọng");
+  差し入れ -> mang đồ ăn vào cho anh; 言ってある (đã dặn/nói) khác 任せてある (đã giao phó) - giữ đúng vì liên quan cốt truyện.
+- Tên: "xưởng Wada Jin" (thay cho "Xưởng thêu Wada" ở bản đầu); "bác sĩ Sakagami"; Tamenosuke (chưa chắc).
+- Cặp gọi cha mẹ: "ba / mẹ" (không dùng "bố").
+
+======================================================================
+5. XƯNG HÔ
+======================================================================
+Cha - con - họ hàng
+- Con gái <-> Yoshizo: "ba" (Yoshizo tự xưng "ba"); nói về mẹ: "mẹ". Khi JA dùng お母さん/お父さん thì người nói là
+  CON GÁI -> dịch "mẹ/ba", không đổi thành "chị tôi / anh Yoshizo".
+- Dì Yoshiko: gọi Yoshizo "anh Yoshizo" (không "cậu ấy"); gọi các cháu "cháu"; các cháu gọi "dì".
+- Fujiyo -> Chizu/Hinako: "em" (đang giận có thể "cô - tôi"); Chizu/Hinako -> Fujiyo: "chị".
+- Chizu <-> Ryoukichi: "anh - em". Ryoukichi gọi Yoshizo "ba", Fujiyo "chị Fujiyo"; Fujiyo gọi anh ta "cậu Ryoukichi".
+- Người ngoài/nhân viên/Uichi nói về ba chị em: "tiểu thư"; ba chị em gọi nhau "chị/em" hoặc tên.
+Fumino - Yoshizo
+- "anh - em" (hẹn hò 6 năm), cả trong hồi tưởng: Fumino gọi "anh Yoshizo / anh", tự xưng "em";
+  Yoshizo gọi "em / Fumino", tự xưng "anh".
+- Fumino nói VỀ Yoshizo: với Uichi (người thông cảm) -> "anh Yajima / anh ấy"; với họ hàng đang căng thẳng ->
+  "ông ấy" / "anh ấy" tuỳ cảm xúc, hoặc "ba của các cô". Không "ngài".
+Uichi và những người quanh ông
+- Fumino -> Uichi: "ông"; Uichi -> Fumino: "cô (Fumino)", tự xưng "tôi", kể cả khi nhắc trước mặt người khác.
+- Uichi -> Wada / Ryoukichi: "cậu"; Wada, Ryoukichi -> Uichi: "ông" / "Giám đốc điều hành".
+- Người nhà Yajima gọi Fumino "cô Fumino"; lúc thù địch "cô ta", "con ả".
+- Umemura Yoshizaburo (thiếu chủ phái Umemura): gọi "cậu Waka" / "cậu Umemura"; Fumino gọi anh ấy "cậu",
+  anh ấy gọi Fumino "cô". Nhân vật Rokurou: "cậu Rokurou".
+Khác
+- ご苦労さま -> "Cô vất vả rồi" (không dịch "Cảm ơn cô").
+- 申し訳ありませんが -> "Thật xin lỗi, nhưng..."; "Xin thất lễ" chỉ cho 失礼; お構いなく -> "đừng bận tâm";
+  はい？ -> "Dạ?" (không tự thêm câu cảm thán).
+
+======================================================================
+6. QUY TRÌNH DỊCH MỘT TẬP MỚI
+======================================================================
+B0. Liệt kê file: JA (CC/STT/OCR), ZH, EN, file Việt của user, bản chốt các tập trước. Đọc TẤT CẢ đến hết trước khi dịch
+    (file dài bị cắt khi mở thì mở tiếp các đoạn còn lại). STT/OCR hay nhiễu: tên bị nghe sai (千寿 -> 地図), từ sai, gộp,
+    lặp, ký tự rác.
+B1. Xác định file chuẩn giờ (user chỉ định) và đo độ lệch giữa các file (mục 3).
+B2. Lập bảng tên riêng & thuật ngữ (mục 4-5); chốt cách đọc tên bằng JA; ghi nghi vấn vào danh sách "chưa chắc".
+B3. Dựng bản ghép đối chiếu: mỗi dòng VI | ZH | JA | EN cạnh nhau theo thời gian.
+B4. Dịch từng cảnh. Mỗi câu: JA nói gì -> ai nói với ai -> quan hệ/cảm xúc lúc đó (chọn đại từ) -> viết tự nhiên.
+    Phân biệt câu hỏi / khẳng định (hay lẫn khi JA gộp dòng). Lệch ZH/EN thì theo JA.
+B5. Áp định dạng (mục 2) và timing (mục 3).
+B6. Tự rà theo checklist (mục 7), rồi xuất file (.srt/.ass tuỳ user).
+
+======================================================================
+7. CHECKLIST RÀ SOÁT (dịch mới và sửa phụ đề có sẵn)
+======================================================================
+[ ] Nghĩa đúng JA; không thêm/bớt ý; không bịa vật/chi tiết.
+[ ] Người nói đúng; câu hỏi/khẳng định đúng (lỗi đã gặp: câu khẳng định của Uichi thành câu hỏi của Wada; câu của Umemura
+    gán cho Fujiyo).
+[ ] Xưng hô đúng quan hệ/cảm xúc, thống nhất toàn tập và với các tập trước (mục 5); không còn "ngài".
+[ ] Thuật ngữ/tên đúng mục 4; từ không quá "mạnh" so với JA ("đòi gì nữa" hơn "giở trò"; "không hợp thời" hơn
+    "cổ lỗ sĩ"; "nói thẳng suy nghĩ thật" hơn "toẹt lòng tham" nếu JA không nói "tham").
+[ ] Không rơi: câu bị ngắt, câu đáp ngắn, câu cuối cảnh.
+[ ] Sắc thái lịch sự (申し訳ありません / 失礼 / お構いなく); thành ngữ dịch theo nghĩa (ケジメ = phép tắc trên dưới;
+    鬼ヶ島 = đảo quỷ).
+[ ] Số liệu, niên hiệu, tiền, giờ đã tính lại.
+[ ] Độ dài/ngắt dòng/số dòng theo mục 2; không còn entry rỗng; chữ trên màn hình đủ và đúng chính tả.
+[ ] Giờ khớp STT/OCR, không chồng lấn.
+[ ] Chỗ chưa chắc đã gom vào danh sách cuối bài.
+
+======================================================================
+8. QUY TRÌNH SỬA / RÀ PHỤ ĐỀ VIỆT CÓ SẴN
+======================================================================
+1. Dump ra dạng: số dòng | giờ | text (đánh số theo thứ tự Dialogue); ghép với ZH/JA/EN theo giờ.
+2. Đọc tuần tự TOÀN BỘ file, không bỏ đoạn cuối.
+3. Ghi lỗi theo nhóm: A. sai nghĩa so với JA (phải sửa); B. xưng hô/thống nhất/quy tắc; C. chưa tự nhiên (nhẹ);
+   D. chưa chắc, cần xem hình.
+4. Trả lời user bằng danh sách "dòng # -> sửa thế nào", ngắn gọn; chưa sửa file khi chưa được yêu cầu.
+5. Khi user bảo xuất: áp sửa bằng script (thay chuỗi theo số dòng, kiểm chuỗi cũ tồn tại), giữ nguyên style/tag/giờ,
+   chỉ chèn dòng khi thiếu (giờ sát trước dòng kế); grep kiểm lại (vd không còn "ngài"), đếm dòng; gửi file + 1-2 câu.
+6. Bản user chốt sau đó: so sánh để đúc kết thêm vào file này.
+
+======================================================================
+9. GHI CHÚ MÔI TRƯỜNG
+======================================================================
+- Không có mạng, không cài thêm package: làm bằng thư viện có sẵn.
+- Python chạy với -I thì thư mục script không nằm trong sys.path: chèn sys.path thủ công.
